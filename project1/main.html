@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Color Flipper</title>
+    <style>
+      body {
+        text-align: center;
+        margin-top: 50px;
+        font-family: Arial, sans-serif;
+      }
+      button {
+        padding: 10px 20px;
+        margin: 5px;
+        font-size: 16px;
+        cursor: pointer;
+        border-radius: 5px;
+        border: solid 1px silver;
+        outline: none;
+      }
+      .green {
+        background-color: green;
+        color: white;
+      }
+      .red {
+        background-color: red;
+        color: white;
+      }
+      .blue {
+        background-color: blue;
+        color: white;
+      }
+      .random {
+        background-color: gray;
+        color: white;
+      }
+    </style>
+  </head>
+  <body>
+    <h3>Color Flipper</h3>
+    <button class="green" onclick="setColor('green')">Green</button>
+    <button class="red" onclick="setColor('red')">Red</button>
+    <button class="blue" onclick="setColor('blue')">Blue</button>
+    <button class="random" onclick="randomColor()">Random</button>
+
+    <script src="index.js"></script>
+  </body>
+</html>
